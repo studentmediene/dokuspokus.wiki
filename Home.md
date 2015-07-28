@@ -10,9 +10,9 @@ The project consists of to main apps, *page* and *wiki*.
 [[The page app|APP: Page]] is just a shell to wrap around our main app: wiki. The reason for this is so that we can re-use the wiki app in any Django project. This also allows us to, at a later point, add other apps to the projects. Perhaps make the page app the main internal page, and have the wiki as a sub-page of that. But, for now, the page app is just an empty shell where the the wiki app installed.
 
 There are three important files in the page app:
-* __settings.py__ - The main page's setting file
-* __urls.py__ - The accessible URLs (includes the wiki app's URLs)
-* __wsgi.py__ - A file for deploying the page app (used in both local testing and by Apache when deployed)
+* __[[settings.py|page/settings.py]]__ - The main page's setting file
+* __[[urls.py|page/urls.py]]__ - The accessible URLs (includes the wiki app's URLs)
+* __[[wsgi.py|page/wsgi.py]]__ - A file for deploying the page app (used in both local testing and by Apache when deployed)
 
 For more info, please see: [[APP: Page]].
 
@@ -20,16 +20,16 @@ For more info, please see: [[APP: Page]].
 [[The wiki app|APP: Wiki]] is the main app, and where all the juicy stuff is. This is the actual wiki, and holds all of the static content (JavaScript, CSS, HTML, images etc.) and all of the logic used in the wiki.
 
 There are six important files in the wiki app:
-* __urls.py__ - All of the valid URL patterns in the wiki, and their respective functions
-* __views.py__ - All of the view-functions for the different URL patterns
-* __models.py__ - The database models
-* __admin.py__ - Defines the editable models in the admin page
-* __search_indexes.py__ - Defines the searchable part of the models
+* __[[urls.py|wiki/urls.py]]__ - All of the valid URL patterns in the wiki, and their respective functions
+* __[[views.py|wiki/views.py]]__ - All of the view-functions for the different URL patterns
+* __[[models.py|wiki/models.py]]__ - The database models
+* __[[admin.py|wiki/admin.py]]__ - Defines the editable models in the admin page
+* __[[search_indexes.py|wiki/search_indexes.py]]__ - Defines the searchable part of the models
 
 And three important folders:
-* __templates/__ - Holds all of the wiki's HTML-templates
-* __static/__ - Holds all the static content the wiki uses (JavaScript, CSS, images etc.)
-* __utils/__ - Holds different utilities used in the wiki (e.g.: slugify)
+* __[[templates/|wiki/templates/]]__ - Holds all of the wiki's HTML-templates
+* __[[static/|wiki/static/]]__ - Holds all the static content the wiki uses (JavaScript, CSS, images etc.)
+* __[[utils/|wiki/utils/]]__ - Holds different utilities used in the wiki (e.g.: slugify)
 
 For more info, please see: [[APP: Wiki]]
 
