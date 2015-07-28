@@ -18,7 +18,7 @@ If you have not done a lot of programming in the past, I recommend watching [thi
 
 If you have done some programming in the past, but not a lot of Python, I recommend [this one hour lecture][6] given by Simeon Franklin. I also recommend watching the tutorial mentioned below.
 
-If you have done a lot of python programming, it might be enough to just watch this '[Create a Wiki in 20 minutes][7]'-tutorial. Keep in mind that this an old tutorial (2007), and a lot has changed in Django, but the main structure and mindset is the same. There are three videos there, but if you feel comfortable with Django after the first one, rather than watching the other two videos, spend your time understanding [[the dokuspokus wiki app|APP: Wiki]].
+If you have done a lot of python programming, it might be enough to just watch this '[Create a Wiki in 20 minutes][7]'-tutorial. Keep in mind that this an old tutorial (2007), and a lot has changed in Django, but the main structure and mindset are the same. There are three videos there, but if you feel comfortable with Django after the first one, rather than watching the other two videos, spend your time understanding [[the dokuspokus wiki app|APP: Wiki]].
 
 [1]: https://github.com/RadioRevolt/dokuspokus/wiki/Learn-Python-and-Django#django
 [2]: https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAcbMi1sH6oAMk4JHw91mC_
