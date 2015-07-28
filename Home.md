@@ -27,7 +27,7 @@ There are six important files in the wiki app:
 * __search_indexes.py__ - Defines the searchable part of the models
 
 And three important folders:
-* __templates/__ - Holds all the wiki's HTML-templates
+* __templates/__ - Holds all of the wiki's HTML-templates
 * __static/__ - Holds all the static content the wiki uses (JavaScript, CSS, images etc.)
 * __utils/__ - Holds different utilities used in the wiki (e.g.: slugify)
 
