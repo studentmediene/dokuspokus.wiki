@@ -14,7 +14,7 @@ There are three important files in the page app:
 * __urls.py__ - The accessible URLs (includes the wiki app's URLs)
 * __wsgi.py__ - A file for deploying the page app (used in both local testing and by Apache when deployed)
 
-For more info, please see: [[APP: Page|APP:-Page]].
+For more info, please see: [[APP: Page]].
 
 ## Wiki
 [[The wiki app|APP:-Wiki]] is the main app, and where all the juicy stuff is. This is the actual wiki, and holds all of the static content (JavaScript, CSS, HTML, images etc.) and all of the logic used in the wiki.
@@ -31,7 +31,7 @@ And three important folders:
 * __static/__ - Holds all the static content the wiki uses (JavaScript, CSS, images etc.)
 * __utils/__ - Holds different utilities used in the wiki (e.g.: slugify)
 
-For more info, please see: [[APP: Wiki|APP:-Wiki]]
+For more info, please see: [[APP: Wiki]]
 
 [1]: https://www.python.org/
 [2]: https://www.djangoproject.com/
