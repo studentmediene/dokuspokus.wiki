@@ -4,10 +4,10 @@ This meta-wiki is meant as a in-depth documentation of Dokuspokus structure and 
 
 Dokuspokus(DP) is written in [Python 3][1] with the web framework [Django][2]. The structure of DP is a pretty straightforward Django structure. If you are unfamiliar with Django, please see the [[Learn Python and Django]] page.
 
-The project consists of to main apps, *page* and *wiki*.
+The project consists of to main apps, *[[page|APP: Page]]* and *[[wiki|APP: Wiki]]*.
 
 ## Page
-[[The page app|APP: Page]] is just a shell to wrap around our main app: wiki. The reason for this is so that we can re-use the wiki app in any Django project. This also allows us to, at a later point, add other apps to the projects. Perhaps make the page app the main internal page, and have the wiki as a sub-page of that. But, for now, the page app is just an empty shell where the the wiki app installed.
+[[The page app|APP: Page]] is just a empty shell to wrap around our main app: [[wiki|APP: Wiki]]. The reason for this is so that we can re-use the wiki app in any Django project. This also allows us to, at a later point, to add other apps to the projects. Perhaps make the page-app the main page, and have the wiki as a sub-page of that. But, for now, the page app is just an empty shell where the wiki app is installed.
 
 There are three important files in the page app:
 * __[[settings.py|page/settings.py]]__ - The main page's setting file
