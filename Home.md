@@ -33,5 +33,3 @@ And three important folders:
 
 [1]: https://www.python.org/
 [2]: https://www.djangoproject.com/
-[3]: https://docs.djangoproject.com/en/1.8/intro/tutorial01/
-[4]: http://showmedo.com/videotutorials/video?name=1100000
