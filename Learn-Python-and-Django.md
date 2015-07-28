@@ -16,7 +16,7 @@ If you have done some programming in the past, and do not wish to spend a lot of
 ## Django
 If you have not done a lot of programming in the past, I recommend watching [this introduction series on Django][5].
 
-If you have done some programming in the past, but not a lot of Python, I recommend [this one hour lecture][6] given by Simeon Franklin. I also recommend watching the tutorial mentioned below.
+If you have done some programming in the past, but not a lot of Python, I recommend [this one-hour-lecture][6] given by Simeon Franklin. I also recommend watching the tutorial mentioned below.
 
 If you have done a lot of python programming, it might be enough to just watch this '[Create a Wiki in 20 minutes][7]'-tutorial. Keep in mind that this an old tutorial (2007), and a lot has changed in Django, but the main structure and mindset are the same. There are three videos there, but if you feel comfortable with Django after the first one, rather than watching the other two videos, spend your time understanding [[the dokuspokus wiki app|APP: Wiki]].
 
