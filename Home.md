@@ -7,7 +7,7 @@ Dokuspokus(DP) is written in [Python 3][1] with the web framework [Django][2]. T
 The project consists of to main apps, *page* and *wiki*.
 
 ## Page
-[[The page app|APP:-Page]] is just a shell to wrap around our main app: wiki. The reason for this is so that we can re-use the wiki app in any Django project. This also allows us to, at a later point, add other apps to the projects. Perhaps make the page app the main internal page, and have the wiki as a sub-page of that. But, for now, the page app is just an empty shell where the the wiki app installed.
+[[The page app|APP: Page]] is just a shell to wrap around our main app: wiki. The reason for this is so that we can re-use the wiki app in any Django project. This also allows us to, at a later point, add other apps to the projects. Perhaps make the page app the main internal page, and have the wiki as a sub-page of that. But, for now, the page app is just an empty shell where the the wiki app installed.
 
 There are three important files in the page app:
 * __settings.py__ - The main page's setting file
@@ -17,7 +17,7 @@ There are three important files in the page app:
 For more info, please see: [[APP: Page]].
 
 ## Wiki
-[[The wiki app|APP:-Wiki]] is the main app, and where all the juicy stuff is. This is the actual wiki, and holds all of the static content (JavaScript, CSS, HTML, images etc.) and all of the logic used in the wiki.
+[[The wiki app|APP: Wiki]] is the main app, and where all the juicy stuff is. This is the actual wiki, and holds all of the static content (JavaScript, CSS, HTML, images etc.) and all of the logic used in the wiki.
 
 There are six important files in the wiki app:
 * __urls.py__ - All of the valid URL patterns in the wiki, and their respective functions
