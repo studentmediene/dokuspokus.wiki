@@ -10,7 +10,7 @@ If you do not usually engage in programming, perhaps only in a course you took s
 
 Bucky Roberts has made programming tutorials on YouTube since 2007 for [thenewboston][3], and this is actually his second Python beginner tutorial series, and thus it's one of the best beginner tutorials around for Python. If you're interested in learning more programming languages, I highly recommend looking at some of his other videos.
 
-#### Some programming experience (e.g. Java and JavaScript)
+#### Some programming experience (e.g. Java, Ruby etc.)
 If you have done some programming in the past, and do not wish to spend a lot of time on universal programming concepts (like loops, conditions, objects etc.) you can skim the [Python tutorial at the python documentation page][4]. Chapter 3 through 9 are the interesting ones. Chapter 2 might be useful if you have never seen python before, or if you are on a Windows machine and want to add Python the the PATH so you can use it from the command line.
 
 ## Django
