@@ -6,7 +6,7 @@ The webserver gets a response, eg.: "GET /view/akademisk_radioklubb.html", and s
 > Hey, WSGI-application, tell Django I need the file "/view/akademisk_radioklubb.html".
 
 WSGI-application walks over to Django, and says:
-> Yo, Django! The webserver needs some file called '/view/akademisk_radioklubb.html'.
+> Yo, Django! The webserver needs some file called "/view/akademisk_radioklubb.html".
 > Know what the hell it's talking about?
 
 Then Django respond:
