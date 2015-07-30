@@ -9,9 +9,9 @@ WSGI-application walks over to Django, and says:
 > Yo, Django! The webserver needs some file called "/view/akademisk_radioklubb.html".
 > Know what the hell it's talking about?
 
-Then Django respond:
+Django checks, and then respond:
 > Howdy there WSGI-applicating, long time no see!
-> I don't have any idea what the heck it's doing, but I ain't got no file called that.
+> I'm sorry, but I ain't got no file called that.
 
 The WSGI-server then walks all the way back to the webserver:
 > Sorry bro, mr. Django didn't know anything about that file.
