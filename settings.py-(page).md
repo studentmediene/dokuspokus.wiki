@@ -1,6 +1,6 @@
 The [settings.py][1] file holds all of the settings for the project. This defines all the installed apps (including wiki and other third party apps), something called _middleware classes_, where to find different things (like templates and static files).
 
-## Secret key
+## Secret Key
 One of the first things you see in the file is:
 ```python
 SECRET_KEY = 'qe5+tv4aht^^8x^g5d-$@4%xy9be-q32*o)6@xc-%!#)7)^3^h'
