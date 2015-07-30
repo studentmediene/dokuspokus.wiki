@@ -1,5 +1,5 @@
 This file specifies all the valid URL patterns in the wiki app, and map them with a view function located in the [[view.py|view.py (wiki)]] file.
-```
+```python
 urlpatterns = [
     url(r'^$', 'wiki.views.home_page', name='home_page'),
     url(r'^login/$', 'wiki.views.login_user', name='login_user'),
