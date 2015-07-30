@@ -10,9 +10,9 @@ The project consists of to main apps, *[[page|APP: Page]]* and *[[wiki|APP: Wiki
 [[The page app|APP: Page]] is just a empty shell to wrap around our main app: [[wiki|APP: Wiki]]. The reason for this is so that we can re-use the wiki app in any Django project. This also allows us to, at a later point, to add other apps to the projects. Perhaps make the page-app the main page, and have the wiki as a sub-page of that. But, for now, the page app is just an empty shell where the wiki app is installed.
 
 There are three important files in the page app:
-* __[[settings.py|page/settings.py]]__ - The main page's setting file
-* __[[urls.py|page/urls.py]]__ - The accessible URLs (includes the wiki app's URLs)
-* __[[wsgi.py|page/wsgi.py]]__ - A file for deploying the page app (used in both local testing and by Apache when deployed)
+* __[[settings.py|settings.py (page)]]__ - The main page's setting file
+* __[[urls.py|urls.py (page)]]__ - The accessible URLs (includes the wiki app's URLs)
+* __[[wsgi.py|wsgi.py (page)]]__ - A file for deploying the page app (used in both local testing and by Apache when deployed)
 
 For more info, please see: [[APP: Page]].
 
