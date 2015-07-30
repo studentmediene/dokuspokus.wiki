@@ -21,7 +21,7 @@ This is just the admin URLs. This is included by default in all Django projects,
 This is the URLs for markdown. I don't think we really use these URLs, as they are for some features of the [django_markdown][4] app that we do not currently use.
 
 ## r'^'
-This patteren matches every URL, or, everything that starts with '' (an empty string). You might think that this will screw up our other patterns, since they also would match this. Fortunately that is not the case. The URL always chooses the pattern that matches "best", or most of the URL (often referred to as the most specific pattern). And something that starts with "admin/" will therefor choose the admin URLs, since that is a more specific, or "better", match. So, in shorts, everything that do not start with either "admin/" nor "markdown/" will match this pattern, and pass it on to the wikis URL patterns (located in urls.py inside the wiki app folder).
+This patteren matches every URL, or, everything that starts with '' (an empty string). You might think that this will screw up our other patterns, since they also would match this. Fortunately this is not the case. The URL always chooses the pattern that matches "best", or most of the URL (often referred to as the most specific pattern). And something that starts with "admin/" will therefor choose the admin URLs, since that is a more specific, or "better", match. So, in shorts, everything that do not start with either "admin/" nor "markdown/" will match this pattern, and pass it on to the wikis URL patterns (located in urls.py inside the wiki app folder).
 
 [1]: https://github.com/RadioRevolt/dokuspokus/blob/master/page/urls.py
 [2]: https://en.wikipedia.org/wiki/Regular_expression
