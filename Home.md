@@ -2,7 +2,7 @@ Welcome to the Dokuspokus wiki!
 
 This meta-wiki is meant as a in-depth documentation of Dokuspokus structure and functionality.
 
-Dokuspokus(DP) is written in [Python 3][1] with the web framework [Django][2]. The structure of DP is a pretty straightforward Django structure. If you are unfamiliar with Django, please see the [[Learn Python and Django]] page.
+Dokuspokus is written in [Python 3][1] with the web framework [Django][2]. If you are unfamiliar with Django and/or Python, please see the [[Learn Python and Django]] page.
 
 The project consists of to main apps, *[[page|APP: Page]]* and *[[wiki|APP: Wiki]]*.
 
