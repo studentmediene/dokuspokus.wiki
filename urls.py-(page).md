@@ -8,7 +8,7 @@ urlpatterns = [
 ```
 Every URL-pattern are wrapped with url. Then it has three (or two) parameters.
 
-The first is the pattern expressed in a [regular expression][2] (think of it like a pattern that a word or sentence may or may not match).
+The first parameter is the pattern expressed in a [regular expression][2] (think of it like a pattern that a word or sentence may or may not match).
 
 The second parameter is the URLs to include. Since this is not really an app, just a empty shell that includes all the other apps we use, it does not have own URLs. It just include URLs form other apps.
 
