@@ -6,9 +6,11 @@ urlpatterns = [
     url(r'^', include('wiki.urls'), name='wiki'),
 ]
 ```
-Every URL-pattern are wrapped with url. Then it has three (or two) parameters. The first is the pattern expressed in a [regular expression][2] (think of it like a pattern that a word or sentence may or may not match). 
+Every URL-pattern are wrapped with url. Then it has three (or two) parameters.
 
-The second parameter is the URLs to include. Since this is not really an app, just a empty shell that includes all the other apps we use, it does not have own URLs. It just include URLs form other apps. 
+The first is the pattern expressed in a [regular expression][2] (think of it like a pattern that a word or sentence may or may not match).
+
+The second parameter is the URLs to include. Since this is not really an app, just a empty shell that includes all the other apps we use, it does not have own URLs. It just include URLs form other apps.
 
 The third (optional) parameter is a name. This can be used when we want use the URL in our site. For example, if we want to include the admin URL somewhere (like a link to the admin page), instead of writing "/admin" (which is the URL to the admin page), we can write something like `{% url 'amdin' %}`, and it will be replaced by the actual URL to the admin page. This is useful incase the admin URL suddenly change, for example from "/admin" to "/root". Then we can simply change the "r'^admin/'" to "r'^root/'" and use the same name, and all the URLs in our site pointing to the admin page will still be correct.
 
