@@ -18,16 +18,16 @@ There are three important files in the page app:
 The wiki app is the main app, and where all the juicy stuff is. This is the actual wiki, and holds all of the static content (JavaScript, CSS, HTML, images etc.) and all of the logic used in the wiki.
 
 There are six important files in the wiki app:
-* __[[urls.py|wiki/urls.py]]__ - All of the valid URL patterns in the wiki, and their respective functions
-* __[[views.py|wiki/views.py]]__ - All of the view-functions for the different URL patterns
-* __[[models.py|wiki/models.py]]__ - The database models
-* __[[admin.py|wiki/admin.py]]__ - Defines the editable models in the admin page
-* __[[search_indexes.py|wiki/search_indexes.py]]__ - Defines the searchable part of the models
+* __[[urls.py|urls.py (wiki)]]__ - All of the valid URL patterns in the wiki, and their respective functions
+* __[[views.py|views.py (wiki)]]__ - All of the view-functions for the different URL patterns
+* __[[models.py|models.py (wiki)]]__ - The database models
+* __[[admin.py|admin.py (wiki)]]__ - Defines the editable models in the admin page
+* __[[search_indexes.py|search_indexes.py (wiki)]]__ - Defines the searchable part of the models
 
 And three important folders:
-* __[[templates/|wiki/templates/]]__ - Holds all of the wiki's HTML-templates
-* __[[static/|wiki/static/]]__ - Holds all the static content the wiki uses (JavaScript, CSS, images etc.)
-* __[[utils/|wiki/utils/]]__ - Holds different utilities used in the wiki (e.g.: slugify)
+* __[[templates/|templates (wiki)]]__ - Holds all of the wiki's HTML-templates
+* __[[static/|static (wiki)]]__ - Holds all the static content the wiki uses (JavaScript, CSS, images etc.)
+* __[[utils/|utils (wiki)]]__ - Holds different utilities used in the wiki (e.g.: slugify)
 
 [1]: https://www.python.org/
 [2]: https://www.djangoproject.com/
